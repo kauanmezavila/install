@@ -6,7 +6,7 @@
 
 **Just link it in your code**
 ```markdowm
-[Install Pipx](https://github.com/kauanmezavila/pipx-install/blob/main/README.md)
+[Install Pipx](https://github.com/kauanmezavila/install/blob/main/pipx/README.md)
 ```
 
 # Install Pipx
