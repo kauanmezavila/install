@@ -82,8 +82,6 @@ sudo apt install pipx
 pipx ensurepath
 ```
 
-> "You got a mail!" Got an error about venv? Click [Here](#report-001)
-
 ##### Arch Linux / Manjaro / EndeavourOS
 
 ```bash
